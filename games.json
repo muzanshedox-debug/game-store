@@ -23,5 +23,12 @@
   "cat": "Apps",
   "url": "https://github.com/muzanshedox-debug/game-store/releases/download/apps/app-1798777876957.apk",
   "assetId": 981829452
+ },
+ {
+  "id": 1798872193566,
+  "title": "Jarvis",
+  "desc": "This is a prsonal Ai assistant",
+  "price": 50,
+  "cat": "Apps"
  }
 ]
